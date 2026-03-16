@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "admin-avatar",
+      "description": "Professional admin avatar",
+      "imageUrl": "https://picsum.photos/seed/admin-123/200/200",
+      "imageHint": "professional avatar"
+    },
+    {
+      "id": "login-bg",
+      "description": "Modern office background for login page",
+      "imageUrl": "https://picsum.photos/seed/office-view/1200/800",
+      "imageHint": "modern office"
+    }
+  ]
+}
